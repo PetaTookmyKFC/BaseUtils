@@ -205,3 +205,24 @@ Define these before including the headers to change behavior:
 - `NO_COLOUR`: Disables ANSI escape codes in output.
 - `NO_FORMAT`: Disables prefixes and suffixes in `PrefixedText`, `SuffixedText`, and `FormattedText`.
 - `NO_DEBUG`: Strips all `base_utils::fmt::Debug()` calls from the binary.
+
+---
+### Basic CMake Fetchcontent install 
+```cmake
+include(FetchContent)
+FetchContent_Declare(
+        BaseUtils
+        GIT_REPOSITORY https://github.com/PetaTookmyKFC/BaseUtils
+        GIT_TAG main
+)
+...
+
+
+target_link_libraries(NativeGUI
+    PRIVATE
+    BaseUtils::baseutils
+    )
+```
+
+
+
