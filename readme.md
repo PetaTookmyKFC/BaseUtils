@@ -218,7 +218,7 @@ FetchContent_Declare(
 ...
 
 
-target_link_libraries(NativeGUI
+target_link_libraries(${PROJECT_NAME}
     PRIVATE
     BaseUtils::baseutils
     )
