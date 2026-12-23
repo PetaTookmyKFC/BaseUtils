@@ -215,6 +215,7 @@ FetchContent_Declare(
         GIT_REPOSITORY https://github.com/PetaTookmyKFC/BaseUtils
         GIT_TAG main
 )
+FetchContent_MakeAvailable(BaseUtils)
 ...
 
 
